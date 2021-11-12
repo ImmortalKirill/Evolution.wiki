@@ -8,7 +8,7 @@
 #### 3.Any live cell with more than three live neighbours dies, as if by overpopulation.
 #### 4.Any dead cell with exactly three live neighbours becomes a live cell, as if by reproduction.
 ![Typical game of life](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FConway%2527s_Game_of_Life&psig=AOvVaw2ugRu7uWhMN2wPF_sLA1qK&ust=1636824713823000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCKCq27Gtk_QCFQAAAAAdAAAAABAK)
-# Our vision of game
+# Our vision of the game
 * So, it was just an prelude. There is no purpose in making exactly the same game. So, we want to improve it with new features. Here are some of them
 #### 1. Give genes to cells so that they can pass them to future generations
 #### 2. Make a finite map with obstacles/different types of ground that can stop reproduction/support it
