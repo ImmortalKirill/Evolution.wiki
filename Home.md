@@ -19,6 +19,7 @@
 #### 1. player can spawn new cells
 #### 2. player can zoom map at any scale
 #### 3. player can save current game
-#### 4. player can move map like in google maps
+#### 4. player can move through map like in google maps
+#### 5. player can speed up game progress, or slow down it
 # Current progress
 * Just starting to code, no progress yet
