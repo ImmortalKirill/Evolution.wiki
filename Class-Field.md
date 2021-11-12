@@ -1,4 +1,4 @@
-# Class Field
+
 ## Attributes
 ### 1.  cells - array of all cells on Field
 ### 2. size_x - width of field(number of cells)
