@@ -1,5 +1,5 @@
-#Here you can see all classes, created in this project.
-#Class Cell
+Here you can see all classes, created in this project.
+# Class Cell
 ## Attributes
 ### 1. live - hp
 ### 2. x, y - coordinates on field
