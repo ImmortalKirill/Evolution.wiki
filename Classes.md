@@ -1,4 +1,4 @@
-Here you can see all classes created in this project
+#Here you can see all classes, created in this project.
 #Class Cell
 ## Attributes
 ### 1. live - hp
