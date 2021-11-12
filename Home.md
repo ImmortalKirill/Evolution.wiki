@@ -7,5 +7,18 @@
 #### 2.Any live cell with two or three live neighbours lives on to the next generation.
 #### 3.Any live cell with more than three live neighbours dies, as if by overpopulation.
 #### 4.Any dead cell with exactly three live neighbours becomes a live cell, as if by reproduction.
-![Typical game of life](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FConway%2527s_Game_of_Life&psig=AOvVaw2ugRu7uWhMN2wPF_sLA1qK&ust=1636824713823000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCKCq27Gtk_QCFQAAAAAdAAAAABAD)
+![Typical game of life](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FConway%2527s_Game_of_Life&psig=AOvVaw2ugRu7uWhMN2wPF_sLA1qK&ust=1636824713823000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCKCq27Gtk_QCFQAAAAAdAAAAABAK)
 # Our vision of game
+* So, it was just an prelude. There is no purpose in making exactly the same game. So, we want to improve it with new features. Here are some of them
+#### 1. Give genes to cells so that they can pass them to future generations
+#### 2. Make a finite map with obstacles/different types of ground that can stop reproduction/support it
+#### 3. Genes will give cell resistance to one type of ground and weakness to another
+#### 4. Create food on a map so cell can live without neighbours
+#### 5. add random spawn of cells(very rare)
+* Role/possibilities of player in the game
+#### 1. player can spawn new cells
+#### 2. player can zoom map at any scale
+#### 3. player can save current game
+#### 4. player can move map like in google maps
+# Current progress
+* Just starting to code, no progress yet
