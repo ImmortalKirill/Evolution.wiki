@@ -15,4 +15,3 @@
 ## 4. Temperature resistance
 ## 5. Sunshine-lovingness
 # Interaction between map and cells
-## 1. When new cell is born
