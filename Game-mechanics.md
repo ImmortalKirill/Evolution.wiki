@@ -4,8 +4,8 @@
 ## * Phenomena
 ### 1. Radioactive cloud
 ## Cell: genes, they have range of units from -100 to 100
-#### 1. moisture-lovingness
-#### 2. Radioactive resistance 
+### 1. moisture-lovingness
+### 2. Radioactive resistance 
 ## Dividing and living of cells
 ### 1.Rules of dividing in matter of number of neighbors are the same as in Game of life. 
 ### 2. Each cell passes its genes to neighbors. How wide its genes are distributed depends on humidity parameter. We have 3 stages: bad stage - cell gives genes only to 4 neighbors by edge. normal stage: everyone around cell. Perfect stage: everyone around cell + 4 cells at the distance of 2.
