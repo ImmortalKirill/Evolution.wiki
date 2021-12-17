@@ -1,19 +1,19 @@
 ## Environment characteristics and phenomena - Each characteristic influences life cell according to their genes and another characteristics
-### * Each map piece has 3 characteristics, they have range of units from -100 to 100
-#### 1. Humidity
-#### 2. Radioactive background
-#### 3. Organic concentration
-### * Phenomena
-#### 1. Lightings
+### 1. Humidity range of units from -100 to 100
+### 2. Food
+## * Phenomena
+### 1. Radioactive cloud
 ## Cell: genes, they have range of units from -100 to 100
 #### 1. moisture-lovingness
 #### 2. Radioactive resistance 
-#### 3. Decay Time - Health points, changes after every frame.
-#### When cell dies, it increases organic concentration.
-## Dividing
-### When new cell is born, It randomly gets each gene from 1 parent. After that there is a chance of mutation. Each parameter can change its value in range -10 to 10 points. Number of neighbor cells needed to make new cell has variability. It depends on two characteristics: humidity and temperature(and corresponding genes). Decay time - depends on genes of new cell and environment.
-## Environment interaction, influence
-### Humidity - Covers all map, Mostly with high number of humidity. influences cell dividing rules and new born cell and decaying time
-### Radioactive background - Looks like some number of constantly moving areas. Mostly with low rate of radioactivity. After some time radioactive rate decreases. changes cell genes rarely and randomly in some range calculated according to radioactive-resistance gene. Reduces time decay according to radioactive-resistance gene. 
-### Organic concentration - Helps cells to live alone, looks like binoms on the map
-### Lightings - appear randomly on small territories 5*5 cells and destroy cells or/and make new ones. Increases or decreases Organic concentration. Increases radioactivity 
+## Dividing and living of cells
+### 1.Rules of dividing in matter of number of neighbors are the same as in Game of life. 
+### 2. Each cell passes its genes to neighbors. How wide its genes are distributed depends on humidity parameter. We have 3 stages: bad stage - cell gives genes only to 4 neighbors by edge. normal stage: everyone around cell. Perfect stage: everyone around cell + 4 cells at the distance of 2.
+### 3.When new cell is born, It is given mean value of parent genes. After that there is a chance of mutation. Each parameter can change its value in range -3 to 3 points. 
+### 4. What stage is now is decided looking at abs. value of the difference between humidity and humidity lovingness. If difference < 10 then stage 3. 10< dif <40 - stage 2, >60 - stage 1.
+### 5. In order to be born, ground cell has to have at least 2 points of food. If cell dies, it drops 1 point of food. If cell stays alive during one step, it consumes 2 points of food. 
+### 6. Radioactivity kills cells if the difference between radioactivity and resistance > 50. Else it causes severe mutations in humidity gene and also resistance increases. If the difference < -50 then nothing changes, cell has immune to radiation
+## Environment
+### Humidity - Covers all map, Mostly with high rate of humidity.
+### Radioactive cloud. Moves through map
+### food. If ground has less then 20 points of food, 0.3 points is added each step.
